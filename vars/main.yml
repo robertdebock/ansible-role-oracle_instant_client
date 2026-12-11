@@ -43,6 +43,7 @@ _oracle_instant_client_required_packages:
   RedHat:
     - libaio
   Ubuntu-24: libaio1t64
+  Ubuntu-26: libaio1t64
   Debian-13:
     - libaio1t64
     - libaio-dev
